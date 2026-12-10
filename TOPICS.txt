@@ -1,0 +1,16 @@
+bongo-cat
+bongo-cat-windows
+bongo-cat-offline
+bongo-cat-tool
+config-tool
+desktop-toy
+settings
+bongo-cat-save-editor
+bongo-cat-config-editor
+bongo-cat-profile-manager
+bongo-cat-config-tool
+bongo-cat-config-tool-windows
+bongo-cat-keybind-editor
+bongo-cat-window-behaviour
+bongo-cat-sound-settings
+bongo-cat-presets

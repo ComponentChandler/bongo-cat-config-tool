@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://componentchandler.github.io/bongo-cat-config-tool/sitemap.xml
